@@ -1,0 +1,18 @@
+# Core
+torch>=2.1.0
+transformers>=4.38.0
+datasets>=2.18.0
+accelerate>=0.27.0
+
+# Fine-tuning
+peft>=0.9.0
+trl>=0.8.0
+
+# Quantization
+bitsandbytes>=0.43.0
+
+# Optional — faster training (single GPU only)
+# unsloth  # Uncomment if using --use_unsloth
+
+# Optional — faster attention (requires CUDA >= 11.6, GPU Ampere+)
+# flash-attn>=2.5.0  # Uncomment if using --use_flash_attn
